@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduFlow Academy — Khóa học của tôi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">EduFlow<span class="accent">Academy</span></span>
+      <span class="brand-tag">Học viện kỹ năng số</span>
+    </div>
+
+    <div class="user-card">
+      <div class="avatar">HV</div>
+      <div>
+        <div class="user-name">Học viên Demo</div>
+        <div class="user-role">🟢 Học viên</div>
+      </div>
+    </div>
+
+    <nav class="menu">
+      <div class="menu-label">Main menu</div>
+      <a class="menu-item active" href="#"><span class="ic">📚</span> Khóa học</a>
+      <a class="menu-item" href="#"><span class="ic">👥</span> Cộng đồng</a>
+      <a class="menu-item" href="#"><span class="ic">💬</span> Tư vấn</a>
+      <a class="menu-item" href="#"><span class="ic">🛟</span> Hỗ trợ</a>
+      <a class="menu-item" href="#"><span class="ic">🤝</span> Đối tác</a>
+    </nav>
+
+    <nav class="menu">
+      <div class="menu-label">Tài khoản</div>
+      <a class="menu-item" href="#"><span class="ic">🔑</span> Nhập mã</a>
+      <a class="menu-item" href="#"><span class="ic">🚪</span> Đăng xuất</a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <button class="btn-gift">🎁 Kích hoạt quà</button>
+      <nav class="toplinks">
+        <a href="#">Trang chủ</a>
+        <a href="#" class="active">Học viên</a>
+        <a href="#">Sản phẩm</a>
+        <a href="#">Đối tác</a>
+      </nav>
+      <div class="top-user">
+        <div class="top-user-name">Học viên Demo</div>
+        <div class="top-avatar">HV</div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <main class="content">
+      <h1>Khóa học của tôi</h1>
+      <p class="subtitle">6 combo theo lộ trình · học theo tiến độ của riêng bạn</p>
+
+      <div class="progress-overview">
+        <div class="progress-head">
+          <span>Tiến độ tổng thể</span>
+          <span class="progress-percent" id="overallPercent">0%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="overallFill" style="width:0%"></div>
+        </div>
+        <div class="progress-foot">
+          <span id="overallCount">0 / 6 khóa hoàn thành</span>
+          <span>📘 Học gần đây: <strong>Tư Duy Nền Tảng</strong> · 6 ngày trước</span>
+        </div>
+      </div>
+
+      <section class="course-grid" id="courseGrid"></section>
+
+      <section class="cta-banner">
+        <div class="cta-icon">📕</div>
+        <div class="cta-text">
+          <div class="cta-kicker">TẤM BẢN ĐỒ HỆ THỐNG</div>
+          <h2>Sở hữu combo trọn bộ — mở khóa toàn bộ lộ trình</h2>
+          <p>6 combo theo lộ trình (giá trị <s>1.490.000đ</s>) — ưu đãi chỉ còn <strong>790.000đ</strong>, kèm 4 bonus và vé vào cộng đồng tinh hoa.</p>
+        </div>
+        <button class="btn-cta">🔓 Nhận ưu đãi ngay</button>
+      </section>
+
+      <section class="reviews">
+        <h3>Đánh giá học viên</h3>
+        <div class="review-grid">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Lộ trình rõ ràng, dễ theo dõi tiến độ từng khóa."</p>
+            <div class="review-name">— Minh T.</div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Giao diện học tập gọn gàng, không bị rối."</p>
+            <div class="review-name">— Lan P.</div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">★★★★☆</div>
+            <p>"Mong có thêm bài tập thực hành cho từng chương."</p>
+            <div class="review-name">— Đức H.</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
